@@ -104,8 +104,7 @@ These figures should agree with the committed SQL, Python output and spreadsheet
 Tools
 The project can be completed with free tools:
 SQLite or a free online SQLite environment for SQL analysis
-Python 3.9+ for database generation and independent validation
-Google Colab or a local Python environment to run Python scripts
+Google Colab (Python development and execution)
 Google Sheets or Excel for spreadsheet analysis
 GitHub for version control and final submission
 A free AI chat assistant for the AI-assisted drafting task
